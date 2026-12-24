@@ -1,0 +1,12 @@
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+__MACOSX/
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.DocumentRevisions-V100/
+.VolumeIcon.icns
